@@ -1,0 +1,8 @@
+# cat=nxcoordinatespicker/; type=string; label=Google Maps API Key
+googleMapsApiKey =
+
+# cat=nxcoordinatespicker/; type=string; label=Default Latitude
+defaultLatitude = 49.490395
+
+# cat=nxcoordinatespicker/; type=string; label=Default Longitude
+defaultLongitude = 11.106203
